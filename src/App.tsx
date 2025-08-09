@@ -1,5 +1,7 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { APITester } from "./APITester";
+import { FeedbackWidget } from "@/components/FeedbackWidget";
+import { FeedbackList } from "@/components/FeedbackList";
 import "./index.css";
 
 import logo from "./logo.svg";
@@ -32,6 +34,10 @@ export function App() {
           <APITester />
         </CardContent>
       </Card>
+
+      <FeedbackList limit={6} />
+
+      <FeedbackWidget />
     </div>
   );
 }
